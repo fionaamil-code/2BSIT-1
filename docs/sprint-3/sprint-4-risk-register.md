@@ -1,6 +1,6 @@
 # Sprint 4 Risk Register
 
-**Prepared:** November 23, 2026 (Sprint 3 Day 8)
+**Prepared:** November 23, 2026 (Sprint 3 Day 8)  
 **Maintained by:** Fiona Joy M. Amil, Scrum Master
 
 **Sprint 3 position when this was prepared:** 34 of 36 tasks (30 new + 6 carried over from Sprint 2) are merged (94%). The two open tasks are S3-SM-04 (this register and the velocity update) and S3-SM-05 (the Sprint 3 review and retrospective report), both in progress. No Sprint 2 or Sprint 3 work is carried over into Sprint 4.
