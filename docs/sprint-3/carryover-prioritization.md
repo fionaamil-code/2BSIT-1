@@ -21,7 +21,7 @@ Every task from Sprints 1 and 2 that is still not merged was listed, the owner w
 
 ## Decisions
 - Must tasks are finished before the Sprint 3 test tasks that depend on them.
-- S2-TST-01 until S2-TST-06 is handed to Fiona Joy M. Amil so testing is shared.
+- S2-TST-01 until S2-TST-06 is handed to Dorothy Faith P. Cosa so testing is shared.
 
 ## Capacity Check for Sprint 3
 | Item | Tasks |
@@ -29,7 +29,7 @@ Every task from Sprints 1 and 2 that is still not merged was listed, the owner w
 | New Sprint 3 tasks | 30 |
 | Carried over (Must + Should) | 6 |
 | Total | 6 |
-| Tasks per member | Amil 6, Cosa 0, Dollesin 0, Caberto 0 |
+| Tasks per member | Amil 0, Cosa 6, Dollesin 0, Caberto 0 |
 
 Caberto holds the most tasks (Developer and Tester). If the total for Caberto is above [n], [action: share or move tasks].
 
