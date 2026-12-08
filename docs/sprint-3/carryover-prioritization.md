@@ -28,7 +28,7 @@ Every task from Sprints 1 and 2 that is still not merged was listed, the owner w
 |---|---|
 | New Sprint 3 tasks | 30 |
 | Carried over (Must + Should) | 6 |
-| Total | 6 |
+| Total | 36 |
 | Tasks per member | Amil 0, Cosa 6, Dollesin 0, Caberto 0 |
 
 Caberto holds the most tasks (Developer and Tester). If the total for Caberto is above [n], [action: share or move tasks].
