@@ -1,7 +1,7 @@
 # Sprint 3 Mid-Sprint Check
 
 **Sprint:** 3
-**Check date:** [date] (Sprint Day 5)
+**Check date:** November 21, 2026 (Sprint Day 5)  
 **Prepared by:** Fiona Joy M. Amil, Scrum Master
 
 ## Progress Summary
