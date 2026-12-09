@@ -3,7 +3,6 @@
 **Sprint:** 3
 **Tester:** Fiona Joy M. Amil
 **Date:** November 20, 2026
-**Build tested:** `main` at commit [short hash]
 **Accounts used:** Superadmin fionajoyamil0110@gmail.com, Admin and User fionajoy0110@gmail.com
 
 ## Totals
