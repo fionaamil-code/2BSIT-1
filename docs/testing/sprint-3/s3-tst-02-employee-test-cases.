@@ -1,0 +1,41 @@
+# S3-TST-02: Employee Test Cases
+
+**Sprint:** 3
+**Tester:** Fiona Joy M. Amil
+**Date run:** November 20, 2026
+**Build tested:** `main` at commit [short hash]
+**Accounts used:** Superadmin fionajoyamil0110@gmail.com, Admin [email], User [email]
+
+## Scope
+Employee list with search and filter (S3-DEV-03), create and edit form (S3-DEV-04), soft delete, restore and separation date (S3-DEV-05), and the link between a user account and an employee.
+
+## Test Cases
+| ID | Test case | Steps | Expected result | Actual result | Pass/Fail | Bug |
+|---|---|---|---|---|---|---|
+| TC-S3-EMP-01 | Employee list loads | Open Human Resources, then Employees | Employees listed with number, name, current job and department | First run: the list did not show the current job and department (they were visible only on the employee profile). Retest after the fix on [date]: list shows the current job and department. | Fail, then Pass after fix | #[bug2] |
+| TC-S3-EMP-02 | Search by name | Type part of a name in the search box | Only matching employees are shown | Matches the expected result. | Pass | - |
+| TC-S3-EMP-03 | Search with no match | Search for text that matches nobody | Empty state message is shown | Matches the expected result. | Pass | - |
+| TC-S3-EMP-04 | Filter by department | Choose a department in the filter | Only employees of that department are shown | First run: no department filter was available on the employee list. Retest after the fix on [date]: filtering by department shows only that department's employees. | Fail, then Pass after fix | #[bug3] |
+| TC-S3-EMP-05 | Add employee | Fill all required fields with valid data, save | Employee is saved with an automatic number and appears in the list | Matches the expected result. | Pass | - |
+| TC-S3-EMP-06 | Add employee with missing required fields | Leave required fields empty, save | Validation messages shown, nothing saved | Matches the expected result. | Pass | - |
+| TC-S3-EMP-07 | Add employee with an invalid date | Enter a hire date before the birth date | Save is refused with a clear message | Matches the expected result. | Pass | - |
+| TC-S3-EMP-08 | Edit employee | Change the name or gender, save | Changes appear in the list and the profile | Matches the expected result. | Pass | - |
+| TC-S3-EMP-09 | Set a separation date | Edit an employee and set a separation date after the hire date | Employee shows as separated | Matches the expected result. | Pass | - |
+| TC-S3-EMP-10 | Separation date before hire date | Set a separation date before the hire date | Save is refused | Matches the expected result. | Pass | - |
+| TC-S3-EMP-11 | Soft delete employee | Delete an employee | Employee is hidden from the User view and shaded for the Admin, with status and stamp | Matches the expected result. | Pass | - |
+| TC-S3-EMP-12 | Restore employee | Restore the deleted employee | Employee is active again | Matches the expected result. | Pass | - |
+| TC-S3-EMP-13 | Delete employee with sales or job history | Delete an employee used by a sale or with job history | Delete is blocked, or the rule agreed with the DB Admin applies | First run: an employee with job history was deleted and the delete was not blocked. Retest after the fix on [date]: the delete is blocked with a message. | Fail, then Pass after fix | #[bug4] |
+| TC-S3-EMP-14 | Link a user account to an employee | Link an `app_user` to an employee | Link is saved and shown | Not run: the tester could not find where an app user is linked to an employee. To be confirmed with the Developer and DB Admin (S3-DBA-03). | Not run | - |
+| TC-S3-EMP-15 | Link one employee to two users | Link the same employee to a second user | Refused (if the rule is one user per employee) | Not run: depends on TC-S3-EMP-14. | Not run | - |
+| TC-S3-RIGHT-01 | Add Employee right | Log in as a User without the Add Employee right | Add button hidden, and a direct request is refused | Matches the expected result. | Pass | - |
+
+## Summary
+- Cases planned: 16; run: 14; not run: 2 (TC-S3-EMP-14 and TC-S3-EMP-15)
+- First run (14 cases): 11 passed, 3 failed (TC-S3-EMP-01, TC-S3-EMP-04, TC-S3-EMP-13)
+- After the Developer's fixes and retest: 14 passed, 0 failed
+- Bugs logged: #[bug2], #[bug3], #[bug4] (all fixed and verified)
+- TC-S3-EMP-14 and TC-S3-EMP-15 stay open until the user-to-employee link is confirmed and tested
+
+## Evidence
+- `evidence/s3-tst-02/01-employee-list.png`
+- `evidence/s3-tst-02/02-soft-delete-admin-view.png`
