@@ -1,8 +1,8 @@
 # Sprint 4 Final Peer Evaluation Collection
 
-**Prepared by:** Fiona Joy M. Amil, Scrum Master
-**Collection opened:** Sprint 4 Day 8
-**Deadline:** Sprint 4 Day 9
+**Prepared by:** Fiona Joy M. Amil, Scrum Master  
+**Collection opened:** Sprint 4 Day 8  
+**Deadline:** Sprint 4 Day 9  
 
 Individual ratings are private. This file records only the form used and who has submitted. Ratings were sent to the instructor privately after the deadline.
 
