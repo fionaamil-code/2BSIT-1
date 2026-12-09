@@ -4,7 +4,7 @@
 **Tester:** Fiona Joy M. Amil
 **Date run:** November 20, 2026
 **Build tested:** `main` at commit [short hash]
-**Accounts used:** Superadmin fionajoyamil0110@gmail.com, Admin [email], User [email]
+**Accounts used:** Superadmin fionajoyamil0110@gmail.com, Admin fionajoy0110@gmail.com
 
 ## Scope
 Employee list with search and filter (S3-DEV-03), create and edit form (S3-DEV-04), soft delete, restore and separation date (S3-DEV-05), and the link between a user account and an employee.
@@ -36,6 +36,3 @@ Employee list with search and filter (S3-DEV-03), create and edit form (S3-DEV-0
 - Bugs logged: #[bug2], #[bug3], #[bug4] (all fixed and verified)
 - TC-S3-EMP-14 and TC-S3-EMP-15 stay open until the user-to-employee link is confirmed and tested
 
-## Evidence
-- `evidence/s3-tst-02/01-employee-list.png`
-- `evidence/s3-tst-02/02-soft-delete-admin-view.png`
